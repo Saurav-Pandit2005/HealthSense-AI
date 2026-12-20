@@ -15,11 +15,11 @@ Track your daily vitals, get an explainable ML-based diabetes risk check, and re
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 <a href="https://health-sense-ai-x.vercel.app">
-  <img src="https://img.shields.io/badge/Live-Demo-3B82F6?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Live-HealthSense AI-3B82F6?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Saurav-Pandit2005/HealthSense-AI">
-  <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-HealthSense AI-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
